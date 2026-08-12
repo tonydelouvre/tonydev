@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projects | Yanuar Arga Sulthony</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Inter:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Kursor Kustom (Ditambahkan agar muncul di halaman ini) -->
+    <div class="custom-cursor"></div>
+
+    <div class="container">
+      <!-- Navbar -->
+      <nav>
+        <div class="logo">tony<span>.dev</span></div>
+
+        <div class="hamburger">
+          <span class="bar"></span>
+          <span class="bar short"></span>
+        </div>
+
+        <div class="nav-links">
+          <a
+            href="#"
+            id="theme-toggle"
+            style="color: var(--text-color); font-size: 0.85rem"
+            >[0] Matrix Mode</a
+          >
+          <a href="index.html">Home</a>
+          <a href="projects.html" style="color: var(--accent-color)"
+            >Projects</a
+          >
+          <a href="index.html#contact">Contact</a>
+        </div>
+      </nav>
+
+      <!-- Projects Section -->
+      <section id="projects" style="padding-top: 20px; min-height: 70vh">
+        <h2 class="section-title">my_projects</h2>
+        <p style="margin-bottom: 40px; color: #8a93a5">
+          Berikut adalah beberapa karya yang pernah aku buat, mulai dari project
+          serius untuk bisnis hingga project eksperimen.
+        </p>
+
+        <!-- Main Projects -->
+        <div class="project-category">
+          <h3>// Main Projects</h3>
+          <div class="projects-grid">
+            <div class="project-card">
+              <div class="img-wrapper">
+                <img
+                  src="img/margriet.png"
+                  alt="Website Margrietcoffee"
+                  class="project-image"
+                />
+                <div class="code-snippet">
+                  <pre><code>fetch('/api/menu')
+  .then(res => render(res));
+// STATUS: 200 OK</code></pre>
+                </div>
+              </div>
+              <h4>Website Margrietcoffee</h4>
+              <p>
+                Platform website modern untuk Margriet Coffee yang dirancang
+                dengan antarmuka estetis, menampilkan profil kafe, informasi
+                menu pilihan, serta pengalaman navigasi yang responsif.
+              </p>
+              <div class="tech-stack">
+                <span>PHP</span><span>HTML</span><span>CSS</span
+                ><span>JavaScript</span>
+              </div>
+              <div class="project-actions">
+                <a
+                  href="https://margrietcoffee.web.id"
+                  target="_blank"
+                  class="project-btn"
+                >
+                  Live &lt;-&gt;
+                </a>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <div class="img-wrapper">
+                <img
+                  src="img/davarental.png"
+                  alt="Website Davarental"
+                  class="project-image"
+                />
+                <div class="code-snippet">
+                  <pre><code>$ whois davarental.web.id
+Domain Name: devarental.web.id
+Status: ACTIVE
+DNS: Configured</code></pre>
+                </div>
+              </div>
+              <h4>Website Davarental</h4>
+              <p>
+                Website layanan sewa genset untuk event dan industri di
+                Surabaya. Menyediakan fitur navigasi layanan, daftar harga, dan
+                tombol reservasi yang terintegrasi langsung untuk pelanggan.
+              </p>
+              <div class="tech-stack">
+                <span>PHP</span><span>HTML</span><span>CSS</span
+                ><span>JavaScript</span>
+              </div>
+
+              <div class="project-actions">
+                <a
+                  href="https://davarental.web.id"
+                  target="_blank"
+                  class="project-btn"
+                >
+                  Live &lt;-&gt;
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <br />
+        <!-- Mini Projects -->
+        <div class="project-category">
+          <h3>// Mini Projects</h3>
+          <div class="projects-grid">
+            <div class="project-card">
+              <div class="img-wrapper">
+                <img
+                  src="img/voidbreaker.png"
+                  alt="Voidbreaker Game"
+                  class="project-image"
+                />
+                <div class="code-snippet">
+                  <pre><code>function update() {
+  player.x += velocity;
+  checkCollision();
+}</code></pre>
+                </div>
+              </div>
+              <h4>Voidbreaker</h4>
+              <p>
+                Mini-game interaktif berbasis web yang dibangun dengan
+                JavaScript murni. Menampilkan implementasi game loop, deteksi
+                tabrakan (collision detection), dan manajemen state secara
+                real-time.
+              </p>
+              <div class="tech-stack">
+                <span>JavaScript</span><span>HTML</span><span>CSS</span>
+              </div>
+
+              <div class="project-actions">
+                <a
+                  href="https://tonydelouvre.github.io/voidbreaker/"
+                  target="_blank"
+                  class="project-btn"
+                >
+                  Live &lt;-&gt;
+                </a>
+                <a
+                  href="https://github.com/tonydelouvre"
+                  target="_blank"
+                  class="project-btn outline"
+                >
+                  Github &gt;
+                </a>
+              </div>
+            </div>
+            <div class="project-card">
+              <div class="img-wrapper">
+                <img
+                  src="img/memorycard.png"
+                  alt="Memory Card Game"
+                  class="project-image"
+                />
+                <div class="code-snippet">
+                  <pre><code>const flipCard = () => {
+  card.classList.toggle('flip');
+};</code></pre>
+                </div>
+              </div>
+              <h4>Memory Card Game</h4>
+              <p>
+                Mini-game tebak kartu memori berbasis web. Walaupun kelihatannya
+                simpel, project eksperimen ini lumayan seru buat ngasah logika
+                array shuffling dan interaksi user langsung pakai JavaScript
+                murni.
+              </p>
+              <div class="tech-stack">
+                <span>JavaScript</span><span>HTML</span><span>CSS</span>
+              </div>
+
+              <div class="project-actions">
+                <a
+                  href="https://tonydelouvre.github.io/memory-card-game/"
+                  target="_blank"
+                  class="project-btn"
+                >
+                  Live &lt;-&gt;
+                </a>
+                <a
+                  href="https://github.com/tonydelouvre/memory-card-game"
+                  target="_blank"
+                  class="project-btn outline"
+                >
+                  Github &gt;
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer>
+        <p>
+          Built with <span style="color: var(--accent-color)">&hearts;</span> by
+          Yanuar Arga Sulthony
+        </p>
+      </footer>
+    </div>
+
+    <!-- Menghubungkan ke file JavaScript utama -->
+    <script src="app.js"></script>
+  </body>
+</html>
